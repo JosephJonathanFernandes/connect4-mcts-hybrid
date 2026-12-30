@@ -1,0 +1,6 @@
+build/
+*.exe
+external/
+__pycache__/
+*.pyc
+.pytest_cache/
