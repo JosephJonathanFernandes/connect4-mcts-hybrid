@@ -12,6 +12,7 @@ See [RESULTS.md](RESULTS.md) for the full write-up, frozen settings, primary/sec
 - **Colour-swapped matches (`openings.tsv`, `60` pairs = `120` games, `50 ms/move`)**:
   - `hybrid` vs `tactical`: `54.17%` (95% CI `[48.33%, 60.00%]`).
 
-## Credits
+## Credits & Development Note
 - **MCTS-Minimax Hybrids**: Baier & Winands.
 - **Ground-Truth Oracle**: Pascal Pons' Connect Four solver (`external/connect4`, AGPL-3.0, not committed to this repository). `-1000` denotes an illegal column.
+- **Development**: Much of the code was written with an AI coding agent, directed and verified through staged tests (1,000,000-position bitboard vs. array check, alpha-beta vs. minimax equivalence, solver-oracle proof verification, and a single frozen run on `test.tsv` at the 200 ms cap chosen after the `tune.tsv` pilot).
